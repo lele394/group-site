@@ -1,0 +1,23 @@
+{
+    "people" : [
+
+        {
+            "name" : "Alice Smith",
+            "image" : "https://picsum.photos/200",
+            "position" : "Associate Professor",
+            "description" : "A member of the group"
+        },
+        {
+            "name" : "Bob Johnson",
+            "image" : "https://picsum.photos/200",
+            "position" : "PhD Student",
+            "description" : "Another member of the group"
+        },
+        {
+            "name" : "Charlie Brown",
+            "image" : "https://picsum.photos/200",
+            "position" : "Research Assistant",
+            "description" : "Yet another member of the group"
+        }
+    ]
+}
